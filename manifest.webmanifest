@@ -1,8 +1,8 @@
 {
-  "name": "الألمانية من الصفر",
+  "name": "الألمانية من الصفر · A1 إلى B2",
   "short_name": "الألمانية",
-  "description": "دورة الألمانية A1 بالعربية: دروس، مفردات، واختبار.",
-  "start_url": "./index.html",
+  "description": "دورة ألمانية كاملة بأربعة مستويات و48 درساً، تعمل بلا إنترنت",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
@@ -11,8 +11,7 @@
   "lang": "ar",
   "dir": "rtl",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
